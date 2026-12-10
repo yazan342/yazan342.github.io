@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Yazan Rashwani — CV</title>
+<!-- Source of public/resume/Yazan-Rashwani-CV.pdf. Rebuild: msedge --headless --no-pdf-header-footer --print-to-pdf=public/resume/Yazan-Rashwani-CV.pdf resume/cv.html -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --ink: #16181d; --muted: #6b6f78; --line: #dcdde1; --soft: #e9eaed; }
+  body { font-family: "Inter", sans-serif; color: var(--ink); font-size: 9pt; line-height: 1.42; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 297mm; position: relative; padding: 12mm 15.5mm 0; border-top: 2mm solid var(--ink); page-break-after: always; overflow: hidden; }
+  .page:last-child { page-break-after: auto; }
+  b, strong { font-weight: 600; }
+
+  header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 3mm; border-bottom: 1px solid var(--line); }
+  h1 { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 28pt; line-height: 1.05; letter-spacing: -0.01em; margin-top: 3mm; }
+  .role { font-family: "Space Grotesk", sans-serif; font-weight: 600; font-size: 12pt; margin-top: 2.5mm; }
+  .contact { display: grid; grid-template-columns: auto auto; column-gap: 2.5mm; font-size: 9pt; line-height: 1.45; }
+  .contact .loc { grid-column: 2; color: var(--muted); }
+  .contact dt { text-align: right; color: var(--muted); font-size: 7.8pt; padding-top: 0.6pt; }
+
+  h2 { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 10.5pt; letter-spacing: 0.14em; text-transform: uppercase; display: flex; align-items: center; gap: 2.5mm; margin: 4.6mm 0 2mm; }
+  h2::before { content: ""; width: 4mm; height: 0.7mm; background: var(--ink); }
+  h2 .cont { text-transform: none; letter-spacing: 0; font-weight: 500; color: var(--muted); }
+  .page > h2:first-child { margin-top: 2mm; }
+
+  .expertise { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm 6mm; }
+  .expertise div { border-left: 0.8mm solid var(--soft); padding-left: 3mm; }
+  .expertise h3 { font-size: 9pt; font-weight: 600; }
+  .expertise p { color: var(--muted); }
+
+  .job { margin-bottom: 2.6mm; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .job-head h3 { font-size: 10pt; font-weight: 600; }
+  .job-head h3 span { font-weight: 400; color: var(--muted); }
+  .job-head time { font-size: 9pt; color: var(--muted); white-space: nowrap; }
+  .sub { font-size: 8.8pt; color: var(--muted); margin-top: 0.3mm; }
+  ul { padding-left: 4mm; margin-top: 1mm; }
+  li { margin-bottom: 0.3mm; }
+  .stack { font-size: 8.6pt; color: var(--muted); margin-top: 1mm; }
+  .stack b { color: var(--ink); }
+
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 5mm; }
+  .card { border: 1px solid var(--line); border-radius: 2mm; padding: 2.6mm 3mm; }
+  .card-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .card-head h3 { font-size: 10.2pt; font-weight: 600; }
+  .card-head span { font-size: 8.6pt; color: var(--muted); }
+  .card p { font-size: 8.7pt; margin-top: 0.8mm; }
+  .card .stack { margin-top: 1.2mm; }
+
+  .skills { display: grid; grid-template-columns: 32mm 1fr; row-gap: 0.8mm; }
+  .skills dt { font-weight: 600; }
+
+  .bottom { display: grid; grid-template-columns: 1fr 0.62fr; gap: 10mm; }
+  .edu p { margin-bottom: 1.4mm; }
+  .edu .sub { margin-top: 0; }
+  .muted { color: var(--muted); }
+
+  footer { position: absolute; left: 15.5mm; right: 15.5mm; bottom: 9mm; border-top: 1px solid var(--line); padding-top: 2mm; display: flex; justify-content: space-between; font-size: 8pt; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<section class="page">
+  <header>
+    <div>
+      <h1>Yazan Rashwani</h1>
+      <div class="role">Full Stack &amp; AI Agents Developer</div>
+    </div>
+    <dl class="contact">
+      <dd class="loc">Damascus, Syria · Open to remote</dd>
+      <dt>Email</dt><dd>rashwaniyazan@gmail.com</dd>
+      <dt>Phone</dt><dd>+963 968 894 558</dd>
+      <dt>Portfolio</dt><dd>yazan342.github.io</dd>
+      <dt>LinkedIn</dt><dd>linkedin.com/in/yazan-rashwani-18ab6118b</dd>
+      <dt>GitLab</dt><dd>gitlab.com/rashwaniyazan</dd>
+    </dl>
+  </header>
+
+  <h2>Profile</h2>
+  <p>Full Stack Developer specializing in building <b>AI agents into web platforms</b> — assistants that understand the product, use its data and take real actions for users. 4+ years delivering production systems with <b>Laravel, .NET, Node.js, React and Next.js</b>: RESTful APIs, admin dashboards, authentication, multi-tenant SaaS, payments and third-party integrations, from database design through testing and deployment. Shipped platforms for clients in Saudi Arabia, Kuwait, Syria and the GCC — including a complete AI marketing agent and a multi-tenant car rental marketplace with a built-in AI assistant, both on the Anthropic API. B.Eng. in Information Technology Engineering with a specialization in Artificial Intelligence (Damascus University).</p>
+
+  <h2>Core Expertise</h2>
+  <div class="expertise">
+    <div><h3>AI Agents &amp; LLM Integration</h3><p>In-app assistants, content &amp; planning agents, analysis agents, tool calling, prompt design — Anthropic API</p></div>
+    <div><h3>Backend Engineering</h3><p>PHP/Laravel, .NET/ABP Framework, Node.js/Express, REST API design, multi-tenancy, authentication, queues, integrations</p></div>
+    <div><h3>Frontend &amp; Web Apps</h3><p>React, Next.js, JavaScript, Blade — dashboards and responsive product interfaces</p></div>
+    <div><h3>Data &amp; Delivery</h3><p>Database design, query optimization, MySQL/PostgreSQL/SQL Server, Redis, testing, Git workflows, Docker/Vercel/cPanel deploys</p></div>
+  </div>
+
+  <h2>Professional Experience</h2>
+  <div class="job">
+    <div class="job-head"><h3>Full Stack Developer · Towards Greatness</h3><time>Apr 2025 – Present</time></div>
+    <div class="sub">Saudi Arabia-based company · Remote, full-time contract</div>
+    <ul>
+      <li>Develop and maintain production web applications with Laravel, Node.js and React, including <b>Tahkem (tahkem.sa)</b> — a digital arbitration platform serving users across Saudi Arabia.</li>
+      <li>Design and build RESTful APIs, administrative dashboards and authentication systems; model and maintain the application databases behind them.</li>
+      <li>Own deployment, testing and debugging across environments, working with a distributed team through Git-based code review and version control.</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> Laravel · PHP · Node.js · React · MySQL · REST APIs · Git</div>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><h3>Full Stack &amp; AI Developer · AIland Media <span>(Freelance)</span></h3><time>Dec 2025 – Jun 2026</time></div>
+    <div class="sub">ailandmedia.com · Remote</div>
+    <ul>
+      <li>Built the complete <b>AI marketing agent</b> end to end — product architecture, data model, agent workflows, UI and production deployment.</li>
+      <li>Designed agent workflows that analyse a business's website to learn its brand and voice, build a content strategy and post plan, and generate on-brand posts.</li>
+      <li>Built AI-assisted analysis of reviews and reach so the agent learns from previous results and recommends what to post next.</li>
+      <li>Developed the platform with Next.js and Neon (PostgreSQL), integrated the Anthropic API and deployed on Vercel.</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> Next.js · React · Anthropic API · Neon (PostgreSQL) · Vercel</div>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><h3>Laravel Developer · B-wire</h3><time>2024 – Feb 2025</time></div>
+    <ul>
+      <li>Developed APIs, Blade interfaces and admin dashboards; designed and managed MySQL and SQLite databases.</li>
+      <li>Integrated <b>MyFatoorah</b> online payments, Firebase, Mailgun transactional email and mobile OTP verification.</li>
+      <li>Deployed and maintained projects on Hostinger and cPanel environments.</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> Laravel · Blade · MySQL · SQLite · MyFatoorah · Firebase · Mailgun</div>
+  </div>
+
+  <footer><span>Yazan Rashwani — Full Stack &amp; AI Agents Developer</span><span>1 / 2</span></footer>
+</section>
+
+<section class="page">
+  <h2>Professional Experience <span class="cont">— continued</span></h2>
+  <div class="job">
+    <div class="job-head"><h3>Freelance Laravel Developer</h3><time>2022 – 2023</time></div>
+    <div class="sub">Remote</div>
+    <ul>
+      <li>Built PHP/Laravel backends and REST APIs powering mobile applications, collaborating with client teams on database design.</li>
+      <li>Improved performance through code refactoring and query optimization; wrote unit tests and handled debugging.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="job-head"><h3>Database Designer &amp; Analyst · Eastmed</h3><time>2021 – 2022</time></div>
+    <ul>
+      <li>Gathered requirements and designed data models; developed SQL queries for ETL workflows.</li>
+      <li>Optimized queries and indexes and implemented security measures to protect sensitive data.</li>
+    </ul>
+  </div>
+
+  <h2>Selected Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <div class="card-head"><h3>Samsarji</h3><span>samsarji.com</span></div>
+      <p>Car sales &amp; rental marketplace — rental offices subscribe and each gets its own tenant to run its whole business, with a built-in AI assistant.</p>
+      <div class="stack">.NET · ABP · Next.js · SQL Server · Anthropic API</div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>AIland Media</h3><span>ailandmedia.com</span></div>
+      <p>AI marketing agent that learns a brand, plans content, writes posts and analyses reviews and reach to decide what to post next.</p>
+      <div class="stack">Next.js · Anthropic API · PostgreSQL · Vercel</div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>Tahkem</h3><span>tahkem.sa</span></div>
+      <p>Digital arbitration platform for Saudi Arabia connecting users with arbitration services, a member directory and case requests.</p>
+      <div class="stack">Laravel · PHP · MySQL · REST APIs</div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>Sour KW</h3><span>sourkw.com</span></div>
+      <p>Website for a Kuwaiti facility management and manpower provider — services, staff categories and quote requests.</p>
+      <div class="stack">React · Node.js · Express</div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>Thamrah</h3><span>thamrah.com</span></div>
+      <p>E-learning platform for Gulf university students — courses by country, university and subject, with student accounts and a mobile app.</p>
+      <div class="stack">Laravel · PHP · MySQL · JavaScript</div>
+    </div>
+  </div>
+
+  <h2>Technical Skills</h2>
+  <dl class="skills">
+    <dt>AI &amp; Agents</dt><dd>AI agent design, LLM integration, tool calling, prompt engineering, Anthropic API</dd>
+    <dt>Backend</dt><dd>PHP, Laravel, .NET (ASP.NET Core), ABP Framework, Node.js, Express, REST APIs, multi-tenancy, authentication, SignalR, payment &amp; third-party API integrations</dd>
+    <dt>Frontend</dt><dd>JavaScript, TypeScript, React, Next.js, Blade, HTML, CSS</dd>
+    <dt>Databases</dt><dd>MySQL, PostgreSQL (Neon), SQL Server, SQLite, Redis, SQL, database design, query &amp; index optimization, ETL</dd>
+    <dt>Tools &amp; Services</dt><dd>Git, GitLab, Docker, Vercel, Hostinger, cPanel, Firebase, Mailgun, MyFatoorah</dd>
+    <dt>Practices</dt><dd>Unit testing, debugging, refactoring, performance tuning, remote collaboration</dd>
+  </dl>
+
+  <div class="bottom">
+    <div class="edu">
+      <h2>Education &amp; Certifications</h2>
+      <p><b>B.Eng. Information Technology Engineering — Artificial Intelligence</b><br><span class="sub">Damascus University · Graduated Sep 2025</span></p>
+      <p><b>Advanced SQL and Database Analysis</b> <span class="muted">— Certificate</span></p>
+      <p><b>English Language Diploma</b> <span class="muted">— New Horizon Center</span></p>
+    </div>
+    <div>
+      <h2>Languages</h2>
+      <p><b>Arabic</b> <span class="muted">— Native</span></p>
+      <p style="margin-top:1.4mm"><b>English</b> <span class="muted">— Fluent</span></p>
+    </div>
+  </div>
+
+  <footer><span>Yazan Rashwani — Full Stack &amp; AI Agents Developer</span><span>2 / 2</span></footer>
+</section>
+
+</body>
+</html>
