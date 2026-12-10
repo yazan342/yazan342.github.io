@@ -178,6 +178,17 @@ export const PROJECTS: ProjectItem[] = [
     image: "/projects/ailand-media.jpg",
   },
   {
+    id: "samsarji",
+    title: "Samsarji",
+    client: "Samsarji",
+    country: "SaaS · Marketplace",
+    description:
+      "A car sales and rental marketplace where rental offices subscribe and each gets its own tenant to run its whole business — with a built-in AI assistant that helps manage everything about their work.",
+    tech: [".NET 10", "ABP Framework", "Next.js", "SQL Server", "Redis", "SignalR", "Anthropic API"],
+    url: "https://samsarji.com/",
+    image: "/projects/samsarji.jpg",
+  },
+  {
     id: "tahkem",
     title: "Tahkem",
     client: "Towards Greatness",
@@ -216,6 +227,8 @@ export const SKILLS: SkillItem[] = [
   { name: "PHP", category: "backend" },
   { name: "Laravel", category: "backend" },
   { name: "Node.js", category: "backend" },
+  { name: ".NET", category: "backend" },
+  { name: "ABP Framework", category: "backend" },
   { name: "REST APIs", category: "backend" },
   { name: "Authentication", category: "backend" },
   { name: "JavaScript", category: "frontend" },
