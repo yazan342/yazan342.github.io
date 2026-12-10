@@ -39,7 +39,7 @@ export const ABOUT = {
   ],
   stats: [
     { label: "Years of experience", value: "4+" },
-    { label: "Live platforms shipped", value: "4+" },
+    { label: "Live platforms shipped", value: "5+" },
     { label: "Agents, built end to end", value: "AI" },
   ],
 };
